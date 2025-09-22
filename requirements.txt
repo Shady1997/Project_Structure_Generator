@@ -1,0 +1,17 @@
+# requirements.txt
+# Core dependencies for Project Structure Generator
+
+# YAML processing for configuration files
+PyYAML>=6.0
+
+# Interactive CLI support (optional)
+inquirer>=3.1.0
+
+# Additional utilities
+pathlib2>=2.3.7; python_version < '3.4'
+
+# Development dependencies (install with: pip install -r requirements-dev.txt)
+# pytest>=7.0.0
+# black>=22.0.0  
+# flake8>=5.0.0
+# mypy>=1.0.0

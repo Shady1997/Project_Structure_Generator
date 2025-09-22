@@ -1,0 +1,34 @@
+API_gRPC
+├── src/
+│   ├── main/
+│   │   ├── java/com/example/grpc/
+│   │   │   ├── GrpcCrudApiApplication.java      # Main application class
+│   │   │   ├── controller/
+│   │   │   │   └── GrpcUserServiceImpl.java     # gRPC service implementation
+│   │   │   ├── service/
+│   │   │   │   ├── UserBusinessService.java     # Business service interface
+│   │   │   │   └── UserServiceImpl.java         # Business logic implementation
+│   │   │   ├── repository/
+│   │   │   │   └── UserRepository.java          # JPA repository
+│   │   │   ├── entity/
+│   │   │   │   └── UserEntity.java              # JPA entity
+│   │   │   ├── mapper/
+│   │   │   │   └── UserMapper.java              # Entity-Proto mapper
+│   │   │   ├── exception/
+│   │   │   │   ├── UserNotFoundException.java   # Custom exceptions
+│   │   │   │   ├── UserAlreadyExistsException.java
+│   │   │   │   └── GlobalExceptionHandler.java  # Global error handling
+│   │   │   └── client/
+│   │   │       └── GrpcClientTest.java          # Test client
+│   │   ├── proto/
+│   │   │   └── user.proto                       # Protocol buffer definition
+│   │   └── resources/
+│   │       └── application.yml                  # Application configuration
+│   └── test/
+│       └── java/com/example/grpc/service/
+│           └── UserServiceTest.java             # Unit tests
+├── target/generated-sources/protobuf/           # Generated gRPC classes
+├── docker-compose.yml                           # Multi-service orchestration
+├── Dockerfile                                   # Container definition
+├── pom.xml                                      # Maven build configuration
+└── README.md                                    # Project documentation'''
