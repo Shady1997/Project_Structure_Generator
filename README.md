@@ -75,7 +75,7 @@ python -m project_generator my-project.txt --verbose
 ```
 ## Or using this quick start command but make sure to update "my-project.txt" with your Structure
 ```bash
-python generate_structure.py
+python generate_structure.py my-project.txt
 ```
 
 ## 🎯 Advanced Usage

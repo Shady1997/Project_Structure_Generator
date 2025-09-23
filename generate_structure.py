@@ -1,4 +1,5 @@
 import os
+import sys
 
 # === Special file contents ===
 special_files = {
@@ -208,11 +209,22 @@ def parse_structure(structure_text):
 
 
 # === Load structure from file ===
-structure_file = 'my-project.txt'
+# === Main entry point ===
+def main():
+    if len(sys.argv) < 2:
+        print("❌ Usage: python -m project_generator <structure-file.txt>")
+        return
 
-if os.path.exists(structure_file):
+    structure_file = sys.argv[1]
+
+    if not os.path.exists(structure_file):
+        print(f"❌ File not found: {structure_file}")
+        return
+
     with open(structure_file, 'r', encoding='utf-8') as file:
         structure_content = file.read()
         parse_structure(structure_content)
-else:
-    print(f"❌ File not found: {structure_file}")
+
+
+if __name__ == "__main__":
+    main()
